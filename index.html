@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  
+
+    <!-- Primary Meta Tags -->
+  <title>Blaise's Graduation Celebration - October 17, 2025 - University of Rwanda</title>
+  <meta name="description" content="Join us in celebrating Aime Blaise IRADUKUNDA's graduation on October 17, 2025 at University of Rwanda, Huye Campus. Your presence makes this day unforgettable.">
+  <meta name="keywords" content="graduation, Blaise, Aime Blaise IRADUKUNDA, University of Rwanda, Huye Campus, graduation celebration, Rwanda graduation">
+  <meta name="author" content="Aime Blaise IRADUKUNDA">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.blaiseva.com/">
+  <meta property="og:title" content="Blaise's Graduation Celebration - October 17, 2025">
+  <meta property="og:description" content="Join us in celebrating Aime Blaise IRADUKUNDA's graduation at University of Rwanda, Huye Campus.">
+  <meta property="og:image" content="https://res.cloudinary.com/dgw5xrrfm/image/upload/v1758302591/hat_s7dhpt.webp">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.blaiseva.com/">
+  <meta property="twitter:title" content="Blaise's Graduation Celebration - October 17, 2025">
+  <meta property="twitter:description" content="Join us in celebrating Aime Blaise IRADUKUNDA's graduation at University of Rwanda, Huye Campus.">
+  <meta property="twitter:image" content="https://res.cloudinary.com/dgw5xrrfm/image/upload/v1758302591/hat_s7dhpt.webp">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="https://res.cloudinary.com/dgw5xrrfm/image/upload/v1758302591/hat_s7dhpt.webp">
+  <link rel="apple-touch-icon" href="https://res.cloudinary.com/dgw5xrrfm/image/upload/v1758302591/hat_s7dhpt.webp">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://www.blaiseva.com/">
+  
+  <!-- Rest of your existing head content -->
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- ... rest of your code ... -->
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Particles (decorative) -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+  <!-- Confetti library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+  <!-- Icons & Fonts -->
+  <link href="https://unpkg.com/lucide-static/font/lucide.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+     --glass: rgba(255,255,255,0.08);
+      --glass-strong: rgba(255,255,255,0.15);
+      --muted: rgba(255,255,255,0.65);
+      --accent-start: #FFB020;
+      --accent-end: #FF6A00;
+    }
+
+    html,body { height:100%; }
+    body{
+      font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(160deg, #071029 0%, #0f2a4a 40%, #0b1530 100%);
+      color: white;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      overflow-x:hidden;
+    }
+
+    h1,h2,h3{ font-family: 'Playfair Display', serif; letter-spacing: -0.02em; }
+
+    /* Elastic animation for modals / toasts */
+    @keyframes popElastic {
+      0% { transform: scale(0.6); opacity: 0; }
+      60% { transform: scale(1.08); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    
+    @keyframes slideInUp {
+      from {
+        transform: translate3d(0, 100%, 0);
+        opacity: 0;
+      }
+      to {
+        transform: translate3d(0, 0, 0);
+        opacity: 1;
+      }
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    
+    @keyframes pulseGlow {
+      0% { box-shadow: 0 0 5px rgba(255, 176, 32, 0.5); }
+      50% { box-shadow: 0 0 20px rgba(255, 176, 32, 0.8); }
+      100% { box-shadow: 0 0 5px rgba(255, 176, 32, 0.5); }
+    }
+
+    /* Soft glass card border with glow */
+    .glass {
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border: 1px solid var(--glass-strong);
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+      backdrop-filter: blur(8px) saturate(110%);
+    }
+    
+    .glass-strong {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(12px) saturate(180%);
+    }
+
+    /* countdown number style */
+    .count-num { font-weight:800; font-feature-settings: "tnum"; font-variant-numeric: tabular-nums; }
+
+    /* subtle glass hover */
+    .btn-glow:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(255,106,0,0.12); }
+
+    /* image styling */
+    .hero-img {
+      width: 420px;
+      max-width: 82%;
+      height: auto;
+      border-radius: 18px;
+      object-fit: cover;
+      border: 1px solid rgba(255,255,255,0.06);
+      filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.5));
+      transition: all 0.4s ease;
+    }
+    .hero-img:hover { 
+      transform: translateY(-8px) scale(1.02); 
+      filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.6));
+    }
+
+    /* small helper */
+    .muted { color: var(--muted); }
+
+    /* thank-you modal */
+    .thank-card { animation: popElastic .55s cubic-bezier(.2,.9,.3,1); }
+
+    /* decorative elements */
+    .floating-icon {
+      animation: float 6s ease-in-out infinite;
+      filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.3));
+    }
+
+    /* button enhancements */
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-start), var(--accent-end));
+      box-shadow: 0 4px 15px rgba(255, 106, 0, 0.25);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(255, 106, 0, 0.35);
+    }
+
+    /* section dividers */
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+      margin: 2rem 0;
+    }
+    
+    /* Toast styling */
+    .toast-container {
+      z-index: 100;
+      animation: slideInUp 0.5s forwards, fadeIn 0.5s forwards;
+    }
+    
+    /* Confetti canvas */
+    #confetti-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
+    }
+    
+    /* Email button pulse animation */
+    .pulse-glow {
+      animation: pulseGlow 2s infinite;
+    }
+
+    /* responsive tweaks */
+    @media (min-width: 1024px) {
+      .hero-img { width: 520px; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-start relative">
+
+  <!-- Confetti canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Background image + particles -->
+  <div class="fixed inset-0 z-0 pointer-events-none">
+    <img src="https://res.cloudinary.com/dgw5xrrfm/image/upload/v1758302252/graduation_pqavae.avif"
+         alt="subtle background" class="w-full h-full object-cover brightness-50">
+    <div id="particles-js" class="absolute inset-0"></div>
+  </div>
+
+  <!-- Decorative floating icons -->
+  <div class="fixed top-20 left-10 z-1 text-amber-400/20 floating-icon hidden md:block">
+    <i class="lucide-star text-5xl" aria-hidden="true"></i>
+    <div class="absolute inset-0 rounded-full border-2 border-amber-400/30"></div>
+  </div>
+  <div class="fixed bottom-40 right-8 z-1 text-sky-400/20 floating-icon hidden md:block" style="animation-delay: 1.5s">
+    <i class="lucide-heart text-4xl" aria-hidden="true"></i>
+  </div>
+  <div class="fixed top-1/3 right-20 z-1 text-emerald-400/20 floating-icon hidden lg:block" style="animation-delay: 2.5s">
+    <i class="lucide-award text-6xl" aria-hidden="true"></i>
+  </div>
+
+  <!-- Page container -->
+  <main class="relative z-10 w-11/12 max-w-6xl mx-auto py-16">
+
+    <!-- Top header -->
+    <header class="flex flex-col items-center gap-6 mb-10 text-center">
+      <div class="inline-flex items-center justify-center w-24 h-24 rounded-full bg-white/6 border border-white/8 glass relative">
+        <div class="absolute inset-0 bg-gradient-to-br from-amber-400/10 to-orange-500/10 rounded-full"></div>
+        <i class="lucide-graduation-cap text-5xl text-yellow-400 relative z-1" aria-hidden="true"></i>
+      </div>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl leading-tight bg-gradient-to-r from-amber-300 to-orange-400 bg-clip-text text-transparent">Celebrating Blaise's Achievement</h1>
+      <p class="max-w-2xl muted text-lg">Join us to celebrate <span class="font-semibold text-yellow-300">Aime Blaise IRADUKUNDA</span> at a joyful graduation ceremony and reception.</p>
+    </header>
+
+    <!-- Invitation card -->
+    <section class="glass rounded-3xl p-8 md:p-10 grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative overflow-hidden">
+      <!-- Decorative corner elements -->
+      <div class="absolute top-0 left-0 w-20 h-20 border-t-2 border-l-2 border-amber-400/30 rounded-tl-3xl"></div>
+      <div class="absolute bottom-0 right-0 w-20 h-20 border-b-2 border-r-2 border-amber-400/30 rounded-br-3xl"></div>
+      
+      <!-- LEFT: image -->
+      <div class="flex items-center justify-center relative">
+        <div class="absolute -inset-4 bg-gradient-to-br from-amber-400/10 to-transparent rounded-2xl blur-xl"></div>
+        <img class="hero-img relative z-2" src="./graduate.webp" alt="Aime Blaise graduation portrait" />
+      </div>
+
+      <!-- RIGHT: event details -->
+      <div class="text-white space-y-6 relative z-2">
+        <div class="flex items-center gap-3 mb-2">
+          <div class="h-px flex-1 bg-gradient-to-r from-transparent to-amber-400/50"></div>
+          <h2 class="text-3xl font-bold flex-shrink-0"> You're Invited </h2>
+          <div class="h-px flex-1 bg-gradient-to-r from-amber-400/50 to-transparent"></div>
+        </div>
+
+        <p class="muted leading-relaxed">
+          With joy and gratitude, I invite you to my <span class="text-yellow-300 font-semibold">Graduation Celebration</span>
+          on <strong>October 17, 2025</strong> at <strong>University of Rwanda — Huye Campus</strong>.
+          Afterwards we'll gather at <strong>Gikondo, Kagunga (Our Home)</strong>. Your presence makes this day unforgettable.
+        </p>
+
+        <!-- key info -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="flex items-start gap-3 p-3 rounded-xl bg-white/3 border border-white/6">
+            <div class="p-2 bg-amber-500/10 rounded-lg">
+              <i class="lucide-map-pin text-amber-400 text-xl"></i>
+            </div>
+            <div>
+              <div class="text-sm muted">Venue</div>
+              <div class="font-semibold">University of Rwanda, Huye Campus</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 p-3 rounded-xl bg-white/3 border border-white/6">
+            <div class="p-2 bg-sky-500/10 rounded-lg">
+              <i class="lucide-clock text-sky-400 text-xl"></i>
+            </div>
+            <div>
+              <div class="text-sm muted">Time</div>
+              <div class="font-semibold">Celebration begins at 15:00 PM</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 p-3 rounded-xl bg-white/3 border border-white/6">
+            <div class="p-2 bg-amber-500/10 rounded-lg">
+              <i class="lucide-home text-yellow-400 text-xl"></i>
+            </div>
+            <div>
+              <div class="text-sm muted">Reception</div>
+              <div class="font-semibold">Gikondo, Kagunga</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 p-3 rounded-xl bg-white/3 border border-white/6">
+            <div class="p-2 bg-emerald-500/10 rounded-lg">
+              <i class="lucide-calendar text-green-400 text-xl"></i>
+            </div>
+            <div>
+              <div class="text-sm muted">Date</div>
+              <div class="font-semibold">Oct 17, 2025</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- action buttons -->
+        <div class="flex flex-col sm:flex-row gap-3 mt-1 text-center ">
+          <a href="https://uwnvzwunzmfzsrrkzlts.supabase.co/storage/v1/object/public/graduate/blaiseGraduation.pdf" download
+             class="inline-flex items-center justify-center gap-3 glass px-5 py-3 rounded-xl font-semibold text-white shadow hover:scale-105 transition-transform group md:w-full">
+            <i class="lucide-download group-hover:animate-bounce"></i>
+            Download Invitation
+          </a>
+
+          <p id="openSupport" class="inline-flex items-center justify-center gap-3 btn-primary px-5 py-3 rounded-xl font-semibold group hover:btn-glow md:w-full " onclick="openSupportModal()">
+            <i class="lucide-heart-handshake group-hover:scale-110 transition-transform text-center">
+              
+            </i>
+            I Will Support
+          </p>
+
+          <a href="mailto:aimeblaise4@gmail.com?subject=Congratulations%20Blaise" class="inline-flex items-center justify-center gap-3 glass px-5 py-3 rounded-xl font-semibold text-white hover:scale-105 transition-transform group pulse-glow md:hidden ">
+            <i class="lucide-mail group-hover:animate-pulse"></i>
+            Email Blaise
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider my-12"></div>
+
+    <!-- Payment & contact block -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="glass p-6 rounded-2xl relative overflow-hidden">
+        <div class="absolute -top-4 -right-4 w-24 h-24 bg-amber-400/5 rounded-full blur-xl"></div>
+        <div class="flex items-center gap-3 mb-4">
+          <div class="p-2 bg-amber-400/10 rounded-lg">
+            <i class="lucide-gift text-amber-400 text-xl"></i>
+          </div>
+          <h3 class="font-semibold text-lg">Support / Contributions</h3>
+        </div>
+        <p class="muted mb-5">If you'd like to support Blaise, use one of these safe options — click to copy the number quickly.</p>
+
+        <div class="space-y-4 relative z-2">
+          <!-- Bank -->
+          <div class="flex items-center justify-between gap-4 p-4 rounded-xl bg-white/3 border border-white/6 hover:bg-white/5 transition-colors">
+            <div class="flex items-center gap-3">
+              <div class="p-2 bg-amber-400/10 rounded-lg">
+                <i class="lucide-bank text-amber-300 text-xl" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="text-sm muted">Bank (Account)</div>
+                <div class="font-semibold">00094650167338</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button class="copy-btn text-sm px-3 py-2 rounded-lg bg-white/5 hover:bg-white/8 transition-colors" data-copy="00094650167338">
+                <i class="lucide-copy"></i> Copy
+              </button>
+            </div>
+          </div>
+
+          <!-- MoMo Pay -->
+          <div class="flex items-center justify-between gap-4 p-4 rounded-xl bg-white/3 border border-white/6 hover:bg-white/5 transition-colors">
+            <div class="flex items-center gap-3">
+              <div class="p-2 bg-emerald-400/10 rounded-lg">
+                <i class="lucide-phone-dollar text-green-300 text-xl" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="text-sm muted">MoMo Pay</div>
+                <div class="font-semibold">*182*8*1*408471#</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button class="copy-btn text-sm px-3 py-2 rounded-lg bg-white/5 hover:bg-white/8 transition-colors" data-copy="*182*8*1*408471#">
+                <i class="lucide-copy"></i> Copy
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile Money -->
+          <div class="flex items-center justify-between gap-4 p-4 rounded-xl bg-white/3 border border-white/6 hover:bg-white/5 transition-colors">
+            <div class="flex items-center gap-3">
+              <div class="p-2 bg-sky-400/10 rounded-lg">
+                <i class="lucide-smartphone text-cyan-300 text-xl" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="text-sm muted">Mobile Money</div>
+                <div class="font-semibold">+250 786 065 249</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <a class="text-sm px-3 py-2 rounded-lg bg-white/5 hover:bg-white/8 transition-colors inline-flex items-center gap-2" href="https://wa.me/250786065249" target="_blank" rel="noopener">
+                <i class="lucide-message-square"></i> WhatsApp
+              </a>
+              <button class="copy-btn text-sm px-3 py-2 rounded-lg bg-white/5 hover:bg-white/8 transition-colors" data-copy="+250786065249">
+                <i class="lucide-copy"></i> Copy
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact & Quick RSVP -->
+      <div class="glass p-6 rounded-2xl flex flex-col justify-between relative overflow-hidden">
+        <div class="absolute -bottom-4 -left-4 w-24 h-24 bg-sky-400/5 rounded-full blur-xl"></div>
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="p-2 bg-sky-400/10 rounded-lg">
+              <i class="lucide-message-circle text-sky-400 text-xl"></i>
+            </div>
+            <h3 class="font-semibold text-lg">Contact & Quick RSVP</h3>
+          </div>
+          <p class="muted mb-5">Prefer a direct message? Use email or WhatsApp to RSVP or send your encouragement.</p>
+
+          <div class="space-y-4 mb-6">
+            <a class="flex items-center gap-4 p-3 rounded-lg border border-white/6 hover:bg-white/4 transition-colors" href="mailto:blaise@example.com">
+              <div class="p-2 bg-amber-400/10 rounded-lg">
+                <i class="lucide-mail text-amber-400 text-xl"></i>
+              </div>
+              <div>
+                <div class="text-sm muted">Email</div>
+                <div class="font-semibold">aimeblaise4@gmail.com</div>
+              </div>
+            </a>
+
+            <a class="flex items-center gap-4 p-3 rounded-lg border border-white/6 hover:bg-white/4 transition-colors" href="https://wa.me/250786065249" target="_blank" rel="noopener">
+              <div class="p-2 bg-emerald-400/10 rounded-lg">
+                <i class="lucide-phone-call text-emerald-400 text-xl"></i>
+              </div>
+              <div>
+                <div class="text-sm muted">WhatsApp</div>
+                <div class="font-semibold">+250 786 065 249</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- small RSVP form -->
+        <form id="quickRsvp" class="mt-5 space-y-4 relative z-2">
+          <label class="text-sm muted">Send a short encouragement</label>
+          <textarea id="encTxt" placeholder="Write something kind..." maxlength="360" class="w-full p-3 rounded-lg bg-transparent border border-white/6 focus:outline-none focus:ring-2 focus:ring-amber-400" required></textarea>
+          <div class="flex gap-3">
+            <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 btn-primary px-4 py-3 rounded-lg font-semibold group">
+              <i class="lucide-send group-hover:animate-pulse"></i> Send Encouragement
+            </button>
+            
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <div class="section-divider my-12"></div>
+
+    <!-- Countdown -->
+    <section class="glass rounded-2xl p-6 relative overflow-hidden">
+      <div class="absolute -top-6 -right-6 w-28 h-28 bg-amber-400/5 rounded-full blur-xl"></div>
+      <div class="flex items-center gap-3 mb-6">
+        <div class="p-2 bg-amber-400/10 rounded-lg">
+          <i class="lucide-clock text-amber-400 text-xl"></i>
+        </div>
+        <h3 class="font-semibold text-lg">Countdown to Graduation</h3>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 relative z-2">
+        <div class="p-4 rounded-xl bg-white/3 text-center border border-white/6">
+          <div class="text-4xl count-num text-amber-300" id="days">00</div>
+          <div class="uppercase text-xs muted mt-1">Days</div>
+        </div>
+        <div class="p-4 rounded-xl bg-white/3 text-center border border-white/6">
+          <div class="text-4xl count-num text-sky-300" id="hours">00</div>
+          <div class="uppercase text-xs muted mt-1">Hours</div>
+        </div>
+        <div class="p-4 rounded-xl bg-white/3 text-center border border-white/6">
+          <div class="text-4xl count-num text-emerald-300" id="minutes">00</div>
+          <div class="uppercase text-xs muted mt-1">Minutes</div>
+        </div>
+        <div class="p-4 rounded-xl bg-white/3 text-center border border-white/6">
+          <div class="text-4xl count-num text-purple-300" id="seconds">00</div>
+          <div class="uppercase text-xs muted mt-1">Seconds</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-12 text-center muted text-sm flex flex-col items-center">
+      <div class="h-px w-32 bg-gradient-to-r from-transparent via-amber-400/30 to-transparent mb-4"></div>
+      Made with ❤ to celebrate Aime Blaise's Graduation
+    </footer>
+  </main>
+
+  <!-- Support Modal (hidden) -->
+  <div id="supportModal" class="fixed inset-0 z-50 hidden items-center justify-center p-6">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeSupportModal()"></div>
+    <div class="relative max-w-md w-full thank-card glass-strong rounded-3xl p-6 z-10 border border-white/10">
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-3">
+          <div class="p-2 bg-amber-400/10 rounded-lg">
+            <i class="lucide-heart text-amber-400 text-xl"></i>
+          </div>
+          <div>
+            <div class="font-semibold">Support Blaise</div>
+            <div class="text-sm muted">Choose a method or leave encouragement</div>
+          </div>
+        </div>
+        <button onclick="closeSupportModal()" class="text-slate-300 hover:text-white transition-colors p-1 rounded-full hover:bg-white/5"><i class="lucide-x"></i></button>
+      </div>
+
+      <div class="space-y-3 mb-4">
+        <div class="p-3 rounded-xl bg-white/3 flex items-center justify-between border border-white/6">
+          <div>
+            <div class="text-sm muted">Bank Account</div>
+            <div class="font-semibold">00094650167338</div>
+          </div>
+          <button class="copy-btn px-3 py-2 rounded-lg text-sm bg-white/5 hover:bg-white/8 transition-colors" data-copy="00094650167338">Copy</button>
+        </div>
+
+        <div class="p-3 rounded-xl bg-white/3 flex items-center justify-between border border-white/6">
+          <div>
+            <div class="text-sm muted">MoMo Pay</div>
+            <div class="font-semibold">*182*8*1*408471#</div>
+          </div>
+          <button class="copy-btn px-3 py-2 rounded-lg text-sm bg-white/5 hover:bg-white/8 transition-colors" data-copy="*182*8*1*408471#">Copy</button>
+        </div>
+
+        <div class="p-3 rounded-xl bg-white/3 flex items-center justify-between border border-white/6">
+          <div>
+            <div class="text-sm muted">Mobile Money</div>
+            <div class="font-semibold">+250786065249</div>
+          </div>
+          <div class="flex gap-2">
+            <a class="px-3 py-2 rounded-lg text-sm bg-white/5 hover:bg-white/8 transition-colors inline-flex items-center gap-1" href="https://wa.me/250786065249" target="_blank" rel="noopener">
+              <i class="lucide-message-square text-xs"></i> WhatsApp
+            </a>
+            <button class="copy-btn px-3 py-2 rounded-lg text-sm bg-white/5 hover:bg-white/8 transition-colors" data-copy="+250786065249">Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <form id="supportFormModal" class="space-y-3">
+        <textarea id="modalEnc" placeholder="Write a short encouragement..." maxlength="600" class="w-full p-3 rounded-xl bg-transparent border border-white/6 focus:outline-none focus:ring-2 focus:ring-amber-400" required></textarea>
+        <div class="flex gap-3">
+          <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 btn-primary px-4 py-3 rounded-xl font-semibold">
+            <i class="lucide-send"></i> Send Encouragement
+          </button>
+          <button type="button" onclick="closeSupportModal()" class="px-4 py-3 border border-white/6 rounded-xl hover:bg-white/5 transition-colors">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Thank-you elastic toast -->
+  <div id="thankToast" class="fixed bottom-8 left-1/2 transform -translate-x-1/2 z-[100] hidden toast-container">
+    <div class="glass-strong p-5 rounded-2xl shadow-lg flex items-center gap-4 max-w-xl border border-white/10">
+      <div class="p-2 bg-amber-400/10 rounded-full">
+        <i class="lucide-sparkles text-2xl text-amber-400"></i>
+      </div>
+      <div>
+        <div class="font-semibold">Thank you!</div>
+        <div class="text-sm muted">Your encouragement means the world — Blaise sends ❤️</div>
+      </div>
+      <button id="closeToast" class="ml-4 text-slate-300 hover:text-white transition-colors p-1 rounded-full hover:bg-white/5"><i class="lucide-x"></i></button>
+    </div>
+  </div>
+
+  <!-- Grand Thank You Popup -->
+  <div id="grandThankYou" class="fixed inset-0 z-[999] flex items-center justify-center p-4 hidden">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-md" onclick="hideGrandThankYou()"></div>
+    <div class="relative max-w-md w-full thank-card rounded-3xl overflow-hidden z-10">
+      <div class="absolute inset-0 bg-gradient-to-br from-amber-500/10 to-orange-600/10 backdrop-blur-lg"></div>
+      <div class="relative z-2 p-8 text-center">
+        <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-amber-400/10 mb-6 mx-auto">
+          <i class="lucide-heart text-4xl text-amber-400"></i>
+        </div>
+        <h3 class="text-2xl font-bold mb-2 bg-gradient-to-r from-amber-300 to-orange-400 bg-clip-text text-transparent">Thank You!</h3>
+        <p class="muted mb-6">Your support and encouragement mean the world to Blaise. This celebration wouldn't be the same without you.</p>
+        <button onclick="hideGrandThankYou()" class="btn-primary px-6 py-3 rounded-xl font-semibold mx-auto">
+          Continue to Celebration
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inline JS: interactions -->
+  <script>
+    /* Particles init */
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 60, density: { enable: true, value_area: 800 } },
+        color: { value: "#ffffff" },
+        shape: { type: "circle" },
+        opacity: { value: 0.05 },
+        size: { value: 3, random: true },
+        line_linked: { enable: false },
+        move: { speed: .6, direction: "none", out_mode: "out" }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: { onhover: { enable: true, mode: "repulse" }, onclick: { enable: false } }
+      }
+    });
+
+    /* Countdown logic */
+    const graduationDate = new Date("2025-10-17T09:00:00").getTime();
+    function updateCountdown(){
+      const now = Date.now();
+      let distance = graduationDate - now;
+      if (distance < 0) distance = 0;
+      const days = Math.floor(distance / (1000*60*60*24));
+      const hours = Math.floor((distance % (1000*60*60*24)) / (1000*60*60));
+      const mins = Math.floor((distance % (1000*60*60)) / (1000*60));
+      const secs = Math.floor((distance % (1000*60)) / 1000);
+
+      document.getElementById('days').textContent = String(days).padStart(2, '0');
+      document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('minutes').textContent = String(mins).padStart(2, '0');
+      document.getElementById('seconds').textContent = String(secs).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    /* Modal open/close */
+    const openSupport = document.getElementById('openSupport');
+    const supportModal = document.getElementById('supportModal');
+
+    function openSupportModal() {
+      supportModal.classList.remove('hidden');
+      supportModal.classList.add('flex');
+      document.getElementById('modalEnc').focus();
+    }
+    function closeSupportModal() {
+      supportModal.classList.add('hidden');
+      supportModal.classList.remove('flex');
+    }
+
+    openSupport.addEventListener('click', openSupportModal);
+
+    /* Copy buttons */
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async (e) => {
+        const value = btn.getAttribute('data-copy') || btn.dataset.copy;
+        if (!value) return;
+        try {
+          await navigator.clipboard.writeText(value);
+          showTemporaryToast(`Copied: ${value}`);
+        } catch(err) {
+          // fallback
+          const ta = document.createElement('textarea');
+          ta.value = value;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+          showTemporaryToast('Copied!');
+        }
+      });
+    });
+
+    /* Temporary small toast for copy actions */
+    function showTemporaryToast(txt) {
+      const t = document.createElement('div');
+      t.className = 'fixed bottom-6 right-6 glass p-3 rounded-lg text-sm z-60 border border-white/10';
+      t.innerText = txt;
+      document.body.appendChild(t);
+      setTimeout(()=> { t.style.opacity = '0'; t.style.transition = 'opacity .5s'; }, 1800);
+      setTimeout(()=> t.remove(), 2600);
+    }
+
+    /* Confetti effect */
+    function triggerConfetti() {
+      confetti({
+        particleCount: 150,
+        spread: 70,
+        origin: { y: 0.6 },
+        colors: ['#FFB020', '#FF6A00', '#ffffff', '#FFD700']
+      });
+      
+      setTimeout(() => {
+        confetti({
+          particleCount: 100,
+          angle: 60,
+          spread: 55,
+          origin: { x: 0 }
+        });
+      }, 250);
+      
+      setTimeout(() => {
+        confetti({
+          particleCount: 100,
+          angle: 120,
+          spread: 55,
+          origin: { x: 1 }
+        });
+      }, 400);
+    }
+
+    /* Quick RSVP send encouragement (inline) */
+    const quickRsvp = document.getElementById('quickRsvp');
+    const encTxt = document.getElementById('encTxt');
+    const thankToast = document.getElementById('thankToast');
+    const closeToastBtn = document.getElementById('closeToast');
+    const grandThankYou = document.getElementById('grandThankYou');
+
+    function showThankToast() {
+      thankToast.classList.remove('hidden');
+      thankToast.classList.add('flex');
+      // remove after 5s
+      setTimeout(hideThankToast, 5200);
+    }
+    function hideThankToast(){
+      thankToast.classList.add('hidden');
+      thankToast.classList.remove('flex');
+    }
+    
+    function showGrandThankYou() {
+      grandThankYou.classList.remove('hidden');
+      grandThankYou.classList.add('flex');
+      triggerConfetti();
+    }
+    
+    function hideGrandThankYou() {
+      grandThankYou.classList.add('hidden');
+      grandThankYou.classList.remove('flex');
+    }
+    
+    closeToastBtn.addEventListener('click', hideThankToast);
+
+    quickRsvp.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const text = encTxt.value.trim();
+      if (!text) { encTxt.focus(); return; }
+
+      // simulate send: (in real app, send to server/email)
+      encTxt.value = '';
+      hideThankToast();
+      showGrandThankYou();
+      // simple accessible announcement
+      announce('Encouragement sent. Thank you.');
+    });
+
+    // Modal form submission
+    const supportFormModal = document.getElementById('supportFormModal');
+    supportFormModal.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const text = document.getElementById('modalEnc').value.trim();
+      if (!text) { document.getElementById('modalEnc').focus(); return; }
+
+      // Clear, close modal, show thank-you
+      document.getElementById('modalEnc').value = '';
+      closeSupportModal();
+      showGrandThankYou();
+      announce('Encouragement sent from modal.');
+    });
+
+    // small helper to make an accessible live region announcement
+    function announce(message) {
+      let region = document.getElementById('srRegion');
+      if (!region) {
+        region = document.createElement('div');
+        region.id = 'srRegion';
+        region.setAttribute('aria-live', 'polite');
+        region.className = 'sr-only';
+        document.body.appendChild(region);
+      }
+      region.textContent = message;
+    }
+
+    // clear button
+    document.getElementById('clearEnc').addEventListener('click', () => encTxt.value = '');
+
+    // open/close support from modal triggers
+    function closeSupportModal(){ supportModal.classList.add('hidden'); supportModal.classList.remove('flex'); }
+    // assign close again to global in case of different scope
+    window.closeSupportModal = closeSupportModal;
+    window.hideGrandThankYou = hideGrandThankYou;
+
+    // Open support modal button is wired earlier (openSupport.addEventListener)
+    // Accessibility: keyboard escape closes modals
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (!supportModal.classList.contains('hidden')) closeSupportModal();
+        if (!thankToast.classList.contains('hidden')) hideThankToast();
+        if (!grandThankYou.classList.contains('hidden')) hideGrandThankYou();
+      }
+    });
+
+    // Make sure toast container is hidden initially (in case JS loads slowly)
+    hideThankToast();
+
+  </script>
+</body>
+</html>
